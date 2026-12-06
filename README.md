@@ -1,12 +1,12 @@
 # Block Boss for macOS
 
-Official macOS binary releases for **Block Boss** (`v2.0 • Build 48`) by Low Effort Digital.
+Official macOS binary releases for **Block Boss** (`v2.0 • Build 49`) by Low Effort Digital.
 
 ## Download
 
 Grab the latest `.dmg` installer from the [Releases](https://github.com/LowEffortDigital/BlockBoss/releases/latest) page:
 
-- **[Block-Boss-v2.0-macOS.dmg](https://github.com/LowEffortDigital/BlockBoss/releases/download/v2.0/Block-Boss-v2.0-macOS.dmg)** — Universal Binary (Apple Silicon & Intel, macOS 12.0+, Build 48)
+- **[Block-Boss-v2.0-macOS.dmg](https://github.com/LowEffortDigital/BlockBoss/releases/download/v2.0/Block-Boss-v2.0-macOS.dmg)** — Universal Binary (Apple Silicon & Intel, macOS 12.0+, Build 49)
 
 ## Install
 
